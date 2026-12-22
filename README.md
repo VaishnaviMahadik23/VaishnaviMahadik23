@@ -214,6 +214,7 @@ I consistently practice Data Structures and Algorithms, Python programming and S
 
 ---
 
+
 # 📈 GitHub Contribution Graph
 
 <p align="center">
@@ -223,16 +224,6 @@ I consistently practice Data Structures and Algorithms, Python programming and S
   />
 </p>
 
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-  <img
-    src="https://github-profile-trophy-liard-delta.vercel.app/?username=VaishnaviMahadik23&theme=radical&no-frame=true&margin-w=10&margin-h=10"
-    alt="Vaishnavi's GitHub Trophies"
-  />
-</p>
 
 ---
 
@@ -254,11 +245,17 @@ I consistently practice Data Structures and Algorithms, Python programming and S
 
 </p>
 
+
 # 🌐 Connect With Me
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/vaishnavimahadik23/)
-- 📧 [Email](mailto:vaishnavimahadik2375@gmail.com)
-- 💻 [GitHub](https://github.com/VaishnaviMahadik23)
+<p align="center">
+  <a href="https://www.linkedin.com/in/vaishnavimahadik23/">LinkedIn</a>
+  &nbsp; | &nbsp;
+  <a href="mailto:vaishnavimahadik2375@gmail.com">Email</a>
+  &nbsp; | &nbsp;
+  <a href="https://github.com/VaishnaviMahadik23">GitHub</a>
+</p>
+
 
 ---
 
