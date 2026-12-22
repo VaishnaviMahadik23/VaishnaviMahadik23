@@ -1,10 +1,10 @@
 # Hi there 👋, I'm Vaishnavi Mahadik
 
-\<h3 align="center">   🐍 Python Developer | 🤖 AI & Machine Learning Enthusiast | 💡 Generative AI Developer \</h3>
+<h3 align="center">   🐍 Python Developer | 🤖 AI & Machine Learning Enthusiast | 💡 Generative AI Developer \</h3>
 
-\<p align="center">   \<a href="[https://github.com/VaishnaviMahadik23](https://github.com/VaishnaviMahadik23)">     \<img src="[https://img.shields.io/github/followers/VaishnaviMahadik23?label=Followers&style=for-the-badge](https://img.shields.io/github/followers/VaishnaviMahadik23?label=Followers\&style=for-the-badge)" alt="GitHub Followers"/>   \</a>   \<img src="[https://komarev.com/ghpvc/?username=VaishnaviMahadik23&label=Profile%20Views&style=for-the-badge](https://komarev.com/ghpvc/?username=VaishnaviMahadik23\&label=Profile%20Views\&style=for-the-badge)" alt="Profile Views"/> \</p>
+<p align="center">   \<a href="[https://github.com/VaishnaviMahadik23](https://github.com/VaishnaviMahadik23)">     \<img src="[https://img.shields.io/github/followers/VaishnaviMahadik23?label=Followers&style=for-the-badge](https://img.shields.io/github/followers/VaishnaviMahadik23?label=Followers\&style=for-the-badge)" alt="GitHub Followers"/>   \</a>   \<img src="[https://komarev.com/ghpvc/?username=VaishnaviMahadik23&label=Profile%20Views&style=for-the-badge](https://komarev.com/ghpvc/?username=VaishnaviMahadik23\&label=Profile%20Views\&style=for-the-badge)" alt="Profile Views"/> \</p>
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/vaishnavimahadik23/](https://www.linkedin.com/in/vaishnavimahadik23/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a>   \<a href="mailto\:vaishnavimahadik2375\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>   \</a> \</p>
+<p align="center">   \<a href="[https://www.linkedin.com/in/vaishnavimahadik23/](https://www.linkedin.com/in/vaishnavimahadik23/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a>   \<a href="mailto\:vaishnavimahadik2375\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>   \</a> \</p>
 
 ---
 
@@ -47,186 +47,148 @@
 
 ---
 
+
 # 🛠️ Tech Stack
 
-## 💻 Programming Languages
+## 🐍 Programming Languages
 
 <p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
   <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
 </p>
 
-## 🌐 Web & Backend Development
+## 🤖 AI & Machine Learning
 
 <p>
+  <img src="https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge" alt="Machine Learning"/>
+  <img src="https://img.shields.io/badge/NLP-4B8BBE?style=for-the-badge" alt="NLP"/>
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
+  <img src="https://img.shields.io/badge/Generative_AI-8E44AD?style=for-the-badge" alt="Generative AI"/>
+  <img src="https://img.shields.io/badge/Google_Gemini_API-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Gemini API"/>
+  <img src="https://img.shields.io/badge/Prompt_Engineering-673AB7?style=for-the-badge" alt="Prompt Engineering"/>
+</p>
+
+## 📊 Python Libraries & Data Analysis
+
+<p>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook"/>
+</p>
+
+## 🌐 Backend & API Development
+
+<p>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/REST_API-02569B?style=for-the-badge" alt="REST API"/>
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot"/>
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-  <img src="https://img.shields.io/badge/REST_API-02569B?style=for-the-badge" alt="REST API"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
 </p>
 
 ## 🗄️ Databases
 
 <p>
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/JDBC-000000?style=for-the-badge" alt="JDBC"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
 </p>
 
-## ☁️ Data Engineering & Cloud
-
-<p>
-  <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="Apache Spark"/>
-  <img src="https://img.shields.io/badge/PySpark-FDEE21?style=for-the-badge&logo=apachespark&logoColor=black" alt="PySpark"/>
-  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure"/>
-  <img src="https://img.shields.io/badge/Azure_Data_Factory-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure Data Factory"/>
-  <img src="https://img.shields.io/badge/Databricks-EF3E42?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks"/>
-</p>
-
-## 📊 Data Analytics
-
-<p>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" alt="Microsoft Excel"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
-</p>
-
-## 🔧 Tools & Platforms
+## 🔧 Developer Tools
 
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
   <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
 </p>
 
 ---
 
+
 # 🌟 Featured Projects
+
+## 🤖 Snap & Study – AI-Powered Learning Assistant
+
+An AI-powered learning application that uses Google's Gemini API to analyze uploaded images and generate contextual explanations and learning content.
+
+**Tech Stack:** `Python` `Streamlit` `Google Gemini API` `Prompt Engineering`
+
+**Highlights:**
+* Integrated Google Gemini API for AI-powered image analysis.
+* Designed prompts to generate structured and context-aware responses.
+* Implemented image upload and AI-generated explanations.
+* Added error handling and retry mechanisms for API failures.
+* Enabled downloading generated content in Markdown format.
+* Integrated email sharing using SMTP.
+
+🔗 **Repository:** [Snap & Study](https://github.com/VaishnaviMahadik23/snap-and-study)
+
+---
+
+## 📊 Food Review Sentiment Analyzer
+
+A machine learning-based application that analyzes food reviews and classifies customer opinions into Positive, Negative and Neutral sentiments using Natural Language Processing.
+
+**Tech Stack:** `Python` `Scikit-learn` `NLP` `TF-IDF` `FastAPI` `SQLite` `Flutter`
+
+**Highlights:**
+* Processed and analyzed a dataset containing 14,351 food reviews.
+* Applied text preprocessing and feature extraction using TF-IDF and Bag-of-Words.
+* Developed a Linear SVM classification model achieving 83.2% accuracy.
+* Built REST API endpoints using FastAPI for sentiment prediction.
+* Integrated SQLite for database management.
+* Developed a Flutter-based interface for user interaction.
+
+🔗 **Repository:** [Food Review Sentiment Analyzer](https://github.com/VaishnaviMahadik23/food-review-analyzer)
+
+---
 
 ## 🔐 Quantum-Safe File Transfer Application
 
-A secure file transfer platform designed using **hybrid encryption techniques** to provide enhanced protection against classical and future quantum-based security threats.
+A secure file transfer application that uses post-quantum cryptographic algorithms and hybrid encryption to protect files during transfer.
 
-### Tech Stack
+**Tech Stack:** `Java` `Spring Boot` `React` `PostgreSQL` `ML-KEM-768` `AES-256-GCM` `ML-DSA-65` `JWT`
 
-`Java` `Spring Boot` `PostgreSQL` `Spring Security` `JWT` `React` `Hybrid Encryption`
+**Highlights:**
+* Implemented post-quantum key establishment using ML-KEM-768.
+* Integrated AES-256-GCM for secure file encryption.
+* Used ML-DSA-65 for digital signatures.
+* Implemented JWT-based authentication and role-based access control.
+* Integrated PostgreSQL for application data management.
+* Developed a React-based frontend with a Spring Boot backend.
 
-### Highlights
-
-* 🔒 JWT-based authentication
-* 🛡️ Hybrid cryptographic architecture
-* 📁 Secure file transfer workflow
-* 👤 Protected user routes
-* 🔐 BCrypt password hashing
-* 🗄️ PostgreSQL database integration
-* ⚛️ React-based frontend
-* 🔐 Security-focused application architecture
+🔗 **Repository:** [Quantum-Safe File Transfer Application](https://github.com/VaishnaviMahadik23/quantum-safe-file-transfer-system)
 
 ---
 
-## 🏦 FinCore – Digital Banking Management Platform
 
-A modern digital banking management platform designed to support different banking roles and workflows.
+# 🧠 Problem Solving & Continuous Learning
 
-### Tech Stack
+I consistently practice Data Structures and Algorithms, Python programming and SQL to strengthen my problem-solving skills and improve my software development fundamentals.
 
-`React` `JavaScript` `REST API` `Axios` `React Router` `CSS`
+**Problem-Solving Topics:**
+* Python Programming and OOP
+* Arrays, Strings and Hashing
+* Searching and Sorting
+* Stack, Queue and Linked Lists
+* Binary Search and Two Pointers
+* Trees and Graphs
+* SQL Queries, JOINs and Subqueries
 
-### Highlights
+**Currently Learning:**
+* Advanced Python Programming
+* Generative AI and LLM Applications
+* Machine Learning and NLP
+* REST API Development
+* Database Management and SQL
 
-* 👤 Role-Based Access Control
-* 🏦 Customer banking dashboard
-* 👨‍💼 Admin management interface
-* 👥 Employee management
-* 🔐 Authentication & protected routes
-* 📊 Dashboard-based banking workflows
-* 📱 Responsive and modern UI
-
----
-
-## 📦 Inventory Management System
-
-A Java JDBC-based application for managing products, suppliers, inventory, and sales using a relational database.
-
-### Tech Stack
-
-`Java` `JDBC` `MySQL`
-
-### Highlights
-
-* 📦 Product management
-* 🏭 Supplier management
-* 📊 Inventory tracking
-* 💰 Sales management
-* 🗄️ MySQL database integration
-* 🔗 JDBC-based database connectivity
-
-🔗 **Repository:**
-https://github.com/VaishnaviMahadik23/Inventory-Management-System
 
 ---
 
-## 🌦️ Weather Dashboard
-
-A responsive React-based web application that displays weather information using a weather API.
-
-### Tech Stack
-
-`React` `JavaScript` `REST API` `CSS`
-
-### Highlights
-
-* 🌤️ Real-time weather information
-* 📍 Location-based weather search
-* 📊 Weather conditions and details
-* 📱 Responsive interface
-* ⚡ API integration
-
----
-
-# 🧠 Problem Solving
-
-I regularly practice **Data Structures & Algorithms** and **SQL problems** to strengthen my problem-solving abilities and prepare for technical interviews.
-
-### Areas I'm Practicing
-
-* Arrays & Strings
-* Linked Lists
-* Stack & Queue
-* Hashing
-* Binary Search
-* Sliding Window
-* Two Pointers
-* Trees & Graphs
-* Dynamic Programming
-* Sorting & Searching
-* SQL Queries
-* Joins & Subqueries
-* Window Functions
-* Database Optimization
-
----
-
-# 📚 Currently Learning
-
-* ☕ Advanced Java
-* 🌱 Spring Boot
-* 🧩 REST API Development
-* 🧠 Data Structures & Algorithms
-* 🗄️ Advanced SQL
-* ⚡ Apache Spark & PySpark
-* ☁️ Azure Data Engineering
-* 📊 Power BI
-* 🐍 Python for Data Analysis
-
----
-
-# 🎯 2026 Goals
+# 🎯 2026-2027 Goals
 
 * 🚀 Solve **500+ DSA problems**
 * ☕ Strengthen **Java & Spring Boot**
@@ -308,17 +270,15 @@ I regularly practice **Data Structures & Algorithms** and **SQL problems** to st
 
 ---
 
-# 💡 Developer Philosophy
+## 💡 Developer Philosophy
 
-> **"Learn consistently. Build practically. Improve continuously."**
-
-I believe the best way to learn technology is by **building real-world projects, solving problems, experimenting with new technologies, and continuously improving.**
+I believe in learning by building, writing clean and maintainable code, and solving real-world problems through technology. I enjoy exploring new tools and continuously improving my technical skills.
 
 ---
 
-# ⚡ Fun Fact
+## ⚡ Fun Fact
 
-✨ I enjoy turning ideas into working applications, solving challenging programming problems, working with data, and exploring technologies that can solve real-world problems.
+I enjoy turning ideas into practical applications and exploring how AI can make everyday tasks easier.
 
 ---
 
