@@ -188,20 +188,6 @@ I consistently practice Data Structures and Algorithms, Python programming and S
 
 ---
 
-# 🎯 2026-2027 Goals
-
-* 🚀 Solve **500+ DSA problems**
-* ☕ Strengthen **Java & Spring Boot**
-* 🗄️ Master **SQL & Database Systems**
-* ⚡ Build strong **Data Engineering fundamentals**
-* ☁️ Improve **Azure & Cloud skills**
-* 📊 Build practical **Data Analytics projects**
-* 🌟 Contribute to **Open Source**
-* 💻 Build and deploy production-ready applications
-* 🤝 Collaborate on meaningful software projects
-
----
-
 # 📊 GitHub Statistics
 
 <p align="center">
