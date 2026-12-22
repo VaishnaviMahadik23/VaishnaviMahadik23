@@ -1,59 +1,49 @@
 # Hi there 👋, I'm Vaishnavi Mahadik
 
-<h3 align="center">
-  💻 Java Developer | Data Engineering Enthusiast  |  Full-Stack Developer  | SQL Learner
-</h3>
+\<h3 align="center">   🐍 Python Developer | 🤖 AI & Machine Learning Enthusiast | 💡 Generative AI Developer \</h3>
 
-<p align="center">
-  <a href="https://github.com/VaishnaviMahadik23">
-    <img src="https://img.shields.io/github/followers/VaishnaviMahadik23?label=Followers&style=for-the-badge" alt="GitHub Followers"/>
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=VaishnaviMahadik23&label=Profile%20Views&style=for-the-badge" alt="Profile Views"/>
-</p>
+\<p align="center">   \<a href="[https://github.com/VaishnaviMahadik23](https://github.com/VaishnaviMahadik23)">     \<img src="[https://img.shields.io/github/followers/VaishnaviMahadik23?label=Followers&style=for-the-badge](https://img.shields.io/github/followers/VaishnaviMahadik23?label=Followers\&style=for-the-badge)" alt="GitHub Followers"/>   \</a>   \<img src="[https://komarev.com/ghpvc/?username=VaishnaviMahadik23&label=Profile%20Views&style=for-the-badge](https://komarev.com/ghpvc/?username=VaishnaviMahadik23\&label=Profile%20Views\&style=for-the-badge)" alt="Profile Views"/> \</p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/vaishnavimahadik23/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:vaishnavimahadik2375@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
+\<p align="center">   \<a href="[https://www.linkedin.com/in/vaishnavimahadik23/](https://www.linkedin.com/in/vaishnavimahadik23/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a>   \<a href="mailto\:vaishnavimahadik2375\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>   \</a> \</p>
 
 ---
 
 ## 🚀 About Me
 
-🎓 **B.Tech Information Technology Student** passionate about building practical software solutions and continuously improving my problem-solving skills.
+🎓 B.Tech Information Technology student passionate about building practical applications using Python, Artificial Intelligence and Machine Learning.
 
-💻 I enjoy working with **Java, Spring Boot, React, Python, SQL, and Data Engineering technologies**.
+🐍 Experienced in Python programming, data preprocessing, machine learning fundamentals and integrating AI models through APIs.
 
-🌱 Currently exploring:
+🤖 Interested in Generative AI, Large Language Models (LLMs), prompt engineering and developing AI-powered applications that solve real-world problems.
 
-* ☕ Java & Advanced Java
-* 🌱 Spring Boot & REST APIs
-* 🧠 Data Structures & Algorithms
-* 🗄️ SQL & Database Management
-* 🐍 Python for Data Analysis
-* ⚡ Apache Spark & PySpark
-* ☁️ Azure & Cloud Technologies
-* 📊 Power BI & Data Visualization
+💻 Also familiar with Java, Spring Boot, React, REST APIs and relational databases.
 
-🔭 Currently working on:
+🌱 Currently Exploring:
 
-* 🔐 **Quantum-Safe File Transfer Application**
-* 🏦 **Digital Banking Management Platform**
-* 📊 **Data Engineering & SQL Projects**
-* 💻 **DSA & Competitive Programming**
+- 🐍 Python Programming & Problem Solving
+- 🤖 Generative AI & Large Language Models
+- 🧠 Machine Learning & Natural Language Processing
+- 🔗 LLM API Integration & Prompt Engineering
+- 📊 Data Analysis & Data Preprocessing
+- 🌐 REST API Development & Integration
+- 🗄️ SQL & Database Management
+- 🔧 Git & GitHub
 
-💡 Areas of interest:
+🔭 Working On:
 
-* Backend Development
-* Full-Stack Development
-* Data Engineering
-* Cloud Technologies
-* Database Systems
-* Cybersecurity
+- 📚 **Snap & Study – AI-Powered Learning Assistant**
+- 📊 **Food Review Sentiment Analyzer**
+- 🔐 **Quantum-Safe File Transfer Application**
+- 💻 Python Programming & Data Structures and Algorithms
+
+💡 Areas of Interest:
+
+- Artificial Intelligence & Machine Learning
+- Generative AI & LLM Applications
+- Python Development
+- AI-Powered Automation
+- Backend Development & REST APIs
+- Data Analysis & Database Systems
 
 ---
 
