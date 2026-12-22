@@ -215,14 +215,26 @@ I consistently practice Data Structures and Algorithms, Python programming and S
 ---
 
 
-# 📈 GitHub Contribution Graph
+
+# 🐍 GitHub Contribution Snake
 
 <p align="center">
-  <img
-    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=VaishnaviMahadik23&theme=react-dark&hide_border=true&area=true"
-    alt="GitHub Contribution Graph"
-  />
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/VaishnaviMahadik23/VaishnaviMahadik23/output/github-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/VaishnaviMahadik23/VaishnaviMahadik23/output/github-snake.svg"
+    />
+    <img
+      alt="GitHub Contribution Snake Animation"
+      src="https://raw.githubusercontent.com/VaishnaviMahadik23/VaishnaviMahadik23/output/github-snake.svg"
+    />
+  </picture>
 </p>
+
 
 
 ---
@@ -244,18 +256,6 @@ I consistently practice Data Structures and Algorithms, Python programming and S
   </a>
 
 </p>
-
-
-# 🌐 Connect With Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/vaishnavimahadik23/">LinkedIn</a>
-  &nbsp; | &nbsp;
-  <a href="mailto:vaishnavimahadik2375@gmail.com">Email</a>
-  &nbsp; | &nbsp;
-  <a href="https://github.com/VaishnaviMahadik23">GitHub</a>
-</p>
-
 
 ---
 
