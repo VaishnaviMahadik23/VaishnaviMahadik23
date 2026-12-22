@@ -207,7 +207,7 @@ I consistently practice Data Structures and Algorithms, Python programming and S
 
 <p align="center">
   <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=VaishnaviMahadik23&theme=radical&hide_border=true"
+    src="https://streak-stats.demolab.com?user=VaishnaviMahadik23&theme=radical&hide_border=true"
     alt="Vaishnavi's GitHub Streak"
   />
 </p>
@@ -218,8 +218,8 @@ I consistently practice Data Structures and Algorithms, Python programming and S
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=VaishnaviMahadik23&theme=react-dark&hide_border=true&area=true"
-    alt="Vaishnavi's GitHub Contribution Graph"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=VaishnaviMahadik23&theme=react-dark&hide_border=true&area=true"
+    alt="GitHub Contribution Graph"
   />
 </p>
 
@@ -253,6 +253,12 @@ I consistently practice Data Structures and Algorithms, Python programming and S
   </a>
 
 </p>
+
+# 🌐 Connect With Me
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/vaishnavimahadik23/)
+- 📧 [Email](mailto:vaishnavimahadik2375@gmail.com)
+- 💻 [GitHub](https://github.com/VaishnaviMahadik23)
 
 ---
 
